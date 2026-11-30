@@ -232,7 +232,7 @@ function setupContactForm(form: HTMLFormElement): void {
     yoruSits();
     // The widget has usually answered again since the last send's reset; waiting for another answer would never end.
     updateSubmit();
-    form.querySelector<HTMLSelectElement>('#category')?.focus();
+    form.querySelector<HTMLInputElement>('#category')?.focus();
   });
 
   function handleResponse(response: SubmitResponse): void {
@@ -306,7 +306,8 @@ function setupContactForm(form: HTMLFormElement): void {
     clearErrors();
     summaryTitle.textContent = errors.length === 1 ? 'Please check one field.' : `Please check ${errors.length} fields.`;
     for (const error of errors) {
-      const control = form.querySelector<HTMLElement>(`[name="${error.field}"]`);
+      // Category is a radio group; the first radio carries id="category" so the summary can focus it.
+      const control = error.field === FIELDS.category ? form.querySelector<HTMLElement>('#category') : form.querySelector<HTMLElement>(`[name="${error.field}"]`);
       const focusTarget = error.field === FIELDS.product ? form.querySelector<HTMLElement>('#product-search') : control;
       const item = document.createElement('li');
       if (control && focusTarget) {
@@ -506,15 +507,16 @@ function setupArrival(products: Record<string, { label: string; home: string }>,
 
 /** Only a registered topic may become a URL default. Visitor text never belongs in a contact URL. */
 function setupCategory(form: HTMLFormElement): void {
-  const select = must(form.querySelector<HTMLSelectElement>('#category'));
+  const radios = Array.from(form.querySelectorAll<HTMLInputElement>(`input[name="${FIELDS.category}"]`));
+  const group = must(radios[0]?.closest<HTMLElement>('fieldset') ?? null);
   const hint = must(form.querySelector<HTMLElement>('[data-consulting-hint]'));
   const requested = findCategory(new URLSearchParams(window.location.search).get('category'));
-  if (requested) select.value = requested.value;
+  if (requested) for (const radio of radios) radio.checked = radio.value === requested.value;
   const update = () => {
-    hint.hidden = select.value !== 'consulting';
-    select.setAttribute('aria-describedby', hint.hidden ? 'category-hint' : 'category-hint consulting-hint');
+    hint.hidden = !radios.some(radio => radio.checked && radio.value === 'consulting');
+    group.setAttribute('aria-describedby', hint.hidden ? 'category-hint' : 'category-hint consulting-hint');
   };
-  select.addEventListener('change', update);
+  for (const radio of radios) radio.addEventListener('change', update);
   form.addEventListener('reset', () => setTimeout(update, 0));
   update();
 }

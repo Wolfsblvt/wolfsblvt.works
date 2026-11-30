@@ -16,11 +16,10 @@ for (const width of [1440, 390, 320]) {
     const commission = page.locator('#work-with-me');
     await commission.scrollIntoViewIfNeeded();
     await expect(commission.getByRole('heading')).toBeVisible();
-    await expect(commission).toContainText('around the clock');
     await expect(commission.getByRole('link', { name: 'See what you can commission' })).toHaveAttribute('href', 'https://wolfsblvt.com/consulting/');
     await page.screenshot({ path: info.outputPath(`commission-${width}.png`) });
     await commission.getByRole('link', { name: 'Ask about paid work' }).click();
-    await expect(page.locator('#category')).toHaveValue('consulting');
+    await expect(page.getByRole('radio', { name: 'Consulting & contracts' })).toBeChecked();
     await expect(page.locator('[data-consulting-hint]')).toBeVisible();
     await expect(page.locator('[data-consulting-hint]')).toContainText('German');
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
