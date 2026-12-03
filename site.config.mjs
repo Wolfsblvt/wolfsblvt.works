@@ -40,7 +40,7 @@ export default {
   },
 
   legal: {
-    lastUpdated: '2026-10-24',
+    lastUpdated: '2026-12-03',
     // Values the Privacy page states about hosting. Each `pending` entry renders as a marked fixture and makes the
     // publication check refuse until it carries the confirmed provider fact. Live readback stays a separate Ops step.
     privacy: {
