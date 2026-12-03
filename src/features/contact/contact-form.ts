@@ -1,11 +1,11 @@
 /**
  * The contact page's behaviour: counters, the searchable project picker kept in sync with the contract's native
- * select (including `?product=` preselection), Turnstile, accessible validation feedback and the three truthful
+ * select, registered `?product=` and `?category=` defaults, Turnstile, accessible validation feedback and the three truthful
  * outcomes in Works words. The Worker owns every decision; this script only presents what it returned.
  *
  * Adapted from the moved service's src/scripts/contact-form.ts (Wolfsblvt/wolfsblvt.com 98a85f8).
  */
-import { FIELDS, LIMITS, OUTCOMES, TURNSTILE_ACTION } from '../../../shared/contact-contract';
+import { FIELDS, LIMITS, OUTCOMES, TURNSTILE_ACTION, findCategory } from '../../../shared/contact-contract';
 import { mountSpot } from '../yoru/client/spot';
 
 type FieldError = { field: string; message: string };
@@ -82,6 +82,7 @@ function setupContactForm(form: HTMLFormElement): void {
   submissionInput.value = crypto.randomUUID();
   const counters = setupCounters(form);
   const picker = setupPicker(form);
+  setupCategory(form);
   setupArrival(products, picker);
   setupLiveErrorClearing(form);
 
@@ -502,6 +503,22 @@ function setupArrival(products: Record<string, { label: string; home: string }>,
     if (slot && icon) slot.replaceWith(icon.cloneNode(true));
     back.hidden = false;
   }
+}
+
+/** Only a registered topic may become a URL default. Visitor text never belongs in a contact URL. */
+function setupCategory(form: HTMLFormElement): void {
+  const radios = Array.from(form.querySelectorAll<HTMLInputElement>(`input[name="${FIELDS.category}"]`));
+  const group = must(radios[0]?.closest<HTMLElement>('fieldset') ?? null);
+  const hint = must(form.querySelector<HTMLElement>('[data-consulting-hint]'));
+  const requested = findCategory(new URLSearchParams(window.location.search).get('category'));
+  if (requested) for (const radio of radios) radio.checked = radio.value === requested.value;
+  const update = () => {
+    hint.hidden = !radios.some(radio => radio.checked && radio.value === 'consulting');
+    group.setAttribute('aria-describedby', hint.hidden ? 'category-hint' : 'category-hint consulting-hint');
+  };
+  for (const radio of radios) radio.addEventListener('change', update);
+  form.addEventListener('reset', () => setTimeout(update, 0));
+  update();
 }
 
 function validateLocally(form: HTMLFormElement): FieldError[] {

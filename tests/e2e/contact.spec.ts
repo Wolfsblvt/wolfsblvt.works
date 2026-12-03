@@ -34,6 +34,51 @@ test('the Worker prepares the form and the button waits for the bot check', asyn
   await page.goto('/contact/');
   await expect(page.locator('[data-contact-form]')).toHaveAttribute('data-form-token', /^\d+\.[0-9a-f]{64}$/);
   await expect(page.locator('[data-submit]')).toBeEnabled();
+  await expect(page.locator('input[name="category"]:checked')).toHaveCount(0);
+  await expect(page.locator('[data-consulting-hint]')).toBeHidden();
+});
+
+test('a consulting arrival selects the topic independently of product, and the visitor can change it', async ({ page }) => {
+  await page.goto('/contact/?category=consulting&product=wolfsblvt-com');
+  const group = page.getByRole('group', { name: 'Roughly what’s it about?' });
+  await expect(page.getByRole('radio', { name: 'Consulting & contracts' })).toBeChecked();
+  await expect(page.locator('#product')).toHaveValue('wolfsblvt-com');
+  await expect(page.locator('[data-consulting-hint]')).toBeVisible();
+  await expect(group).toHaveAttribute('aria-describedby', 'category-hint consulting-hint');
+  await page.getByRole('radio', { name: 'Something else' }).check();
+  await expect(page.locator('[data-consulting-hint]')).toBeHidden();
+  await expect(group).toHaveAttribute('aria-describedby', 'category-hint');
+  await expect(page.locator('#product')).toHaveValue('wolfsblvt-com');
+});
+
+test('an unknown topic is ignored without affecting a recognized product', async ({ page }) => {
+  await page.goto('/contact/?category=%3Cb%3Eunexpected-topic%3C%2Fb%3E&product=diffdevil');
+  await expect(page.locator('input[name="category"]:checked')).toHaveCount(0);
+  await expect(page.locator('#product')).toHaveValue('diffdevil');
+  await expect(page.locator('[data-consulting-hint]')).toBeHidden();
+  await expect(page.locator('body')).not.toContainText('unexpected-topic');
+});
+
+test('a paid enquiry sends the selected topic and a new message clears its context', async ({ page }) => {
+  let submitted = '';
+  await page.route('**/contact/**', async route => {
+    if (route.request().method() !== 'POST') return route.continue();
+    submitted = route.request().postData() ?? '';
+    await route.fulfill({ json: { ok: true, outcome: 'sent', reference: 'WW-20261116-ABCDE', retryable: false } });
+  });
+  await page.goto('/contact/?category=consulting');
+  await expect(page.getByRole('radio', { name: 'Consulting & contracts' })).toBeChecked();
+  await expect(page.locator('#product')).toHaveValue('');
+  await page.getByLabel('Your email').fill('ada@example.org');
+  await page.getByLabel('Subject').fill('An audit of our autonomous agents');
+  await page.getByLabel('Your message').fill('I would like a human-only assessment and written recommendations.');
+  await page.locator('[data-submit]').click();
+  await expect(page.locator('[data-outcome]')).toContainText('Thanks.');
+  expect(submitted).toContain('name="category"\r\n\r\nconsulting');
+  await page.locator('[data-another]').click();
+  await expect(page.locator('#category')).toBeFocused();
+  await expect(page.locator('input[name="category"]:checked')).toHaveCount(0);
+  await expect(page.locator('[data-consulting-hint]')).toBeHidden();
 });
 
 test('missing fields are summarised, linked and focused', async ({ page }) => {

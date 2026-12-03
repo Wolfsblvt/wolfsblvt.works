@@ -78,6 +78,10 @@ const productsJson = JSON.stringify(Object.fromEntries(CONTACT_PRODUCTS.map((p) 
                   <label class="pill"><input type="radio" name={FIELDS.category} value={c.value} id={i === 0 ? 'category' : `category-${c.value}`} /><span class="pill-t">{c.label}</span></label>
                 ))}
               </div>
+              <p class="hint consulting-hint" id="consulting-hint" data-consulting-hint hidden>
+                Helpful to include: what’s stuck or undecided, what you’ve already tried, a deadline if there is one, and a rough budget.
+                Say whether you want one session, a bounded task, or something recurring. German is fine too.
+              </p>
             </fieldset>
 
             <div class="field" data-combo>

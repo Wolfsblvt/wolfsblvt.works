@@ -29,6 +29,7 @@
 .lbl { display: flex; align-items: baseline; gap: 8px; margin: 0 0 8px; padding: 0; font: 600 15px var(--sans); color: var(--text); }
 .opt { font: 500 12px var(--sans); color: var(--text-faint); letter-spacing: .02em; }
 .hint { margin: -2px 0 10px; font: 13.5px/1.45 var(--sans); color: var(--text-faint); }
+.consulting-hint { margin: 12px 0 0; color: var(--text-soft); }
 .lbl-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
 .count { font: 12.5px var(--sans); color: var(--text-faint); font-variant-numeric: tabular-nums; }
 .count.over { color: var(--rose); }
