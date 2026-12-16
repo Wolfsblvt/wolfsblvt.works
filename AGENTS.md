@@ -11,7 +11,7 @@ Wolf's private data. It carries only what is specific to this repository.
 Read [docs/VISION.md](docs/VISION.md) for what the site is for and [docs/DECISIONS.md](docs/DECISIONS.md) before
 changing how anything looks or behaves: most of the design is deliberate in ways the code can't explain. The design
 canvas in `design/the-walk/project/` and maintained identity masters in `brand/source/works/` are the design sources;
-the five project windows live in `src/sections/projects/` and the Pile's entry scenes in `src/features/pile/entries/`.
+the six project windows live in `src/sections/projects/` and the Pile's entry scenes in `src/features/pile/entries/`.
 `design/marks/` preserves the co-design record; `brand/bundle/works/` is the sole consumer identity root. A change that departs from
 them is a decision to record, not a cleanup. [docs/PROJECT-MAP.md](docs/PROJECT-MAP.md) says where things live.
 [The asset catalogue](assets/README.md) points to the canonical SVG, PNG and animated files. Website production reads

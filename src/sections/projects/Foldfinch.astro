@@ -1,0 +1,59 @@
+---
+/**
+ * Foldfinch's window: one lookup from the App Store's Share Sheet. The project speaks in its own night ground, its
+ * gold finch and the words its answers use. The scene is a single answer with its three kinds of knowledge kept
+ * apart: what someone tested on a Duo, what the listing only says, and what nobody knows yet. The app shown is
+ * invented and wears a lettered tile, as Foldfinch's own design sheet does, so nobody else's app is judged here.
+ * The lockup is the project's own, from its brand bundle (design/the-walk/assets/foldfinch/).
+ */
+import site from '../../../site.config.mjs';
+import lockupUrl from '../../../design/the-walk/assets/foldfinch/lockup-on-dark.svg?url';
+import Anchor from '../../components/Anchor.astro';
+import Icon from '../../components/Icon.astro';
+import './foldfinch.css';
+
+const KNOWN = [
+  { kind: 'seen', label: 'Tested on a Duo', words: 'Someone ran version 3.1 on a Duo. That’s where the bars come from.' },
+  { kind: 'said', label: 'From the listing', words: '“Supports iPhone Duo.” The developer says so. A claim, not a test.' },
+  { kind: 'open', label: 'Still unknown', words: 'Version 4.0. Nobody has run it on a Duo yet.' },
+] as const;
+---
+
+<section id="foldfinch" class="frame sec lift" aria-labelledby="ff-h">
+  <div class="ff" data-reveal="ff">
+    <Anchor id="foldfinch" name="Foldfinch" />
+    <div class="ff-copy">
+      <h2 id="ff-h" class="ff-name"><img src={lockupUrl} alt="Foldfinch" width="278" height="43" /></h2>
+      <p class="ff-kicker">Compatibility for iPhone Duo <span class="ff-standing">In development</span></p>
+      <p class="ff-q">What is actually known about how this app behaves on iPhone Duo?</p>
+      <p class="ff-body">Plenty of ordinary apps still letterbox, stretch or stumble on the Duo’s inner display, and the App Store listing won’t tell you. Communities of owners already collect that evidence. Foldfinch brings it to where you choose apps, and keeps a test on a real Duo apart from a claim.</p>
+      <p class="ff-body">Free and open source. Everything is looked up on your device: no account, no ads, no server of ours.</p>
+      <div class="ff-actions">
+        <a class="ff-btn" href={site.links.foldfinch}>foldfinch.app →</a>
+        <a class="ff-btn ff-btn-line" href={site.links.foldfinchSource}>Source on GitHub</a>
+      </div>
+    </div>
+
+    <div class="ff-sheet">
+      <p class="ff-share">
+        <span class="ff-tile" aria-hidden="true">K</span>
+        <span class="ff-app-name"><b>Kettlewick</b><span>Shared from the App Store</span></span>
+        <span class="ff-act"><Icon ui="lucide:share" size={14} />Check Duo compatibility</span>
+      </p>
+      <div class="ff-answer">
+        <div class="ff-draw" aria-hidden="true"><span class="ff-draw-app"></span></div>
+        <div>
+          <p class="ff-eyebrow">On iPhone Duo</p>
+          <p class="ff-word">Letterboxed</p>
+          <p class="ff-gloss">Stays phone-sized when you unfold, with bars on both sides.</p>
+        </div>
+      </div>
+      <dl class="ff-rows">
+        {KNOWN.map((row) => (
+          <div class={`ff-row ff-${row.kind}`}><dt>{row.label}</dt><dd>{row.words}</dd></div>
+        ))}
+      </dl>
+      <p class="ff-rule">No report means unknown, not broken.</p>
+    </div>
+  </div>
+</section>

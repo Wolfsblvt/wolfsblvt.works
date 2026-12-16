@@ -50,6 +50,7 @@
 
 /* ---------- the way past the windows: offset and uneven, not a parallel line of items ---------- */
 @media (min-width: 1000px) {
+  .ff { margin-right: clamp(0px, 5vw, 80px); }
   .smol-frame .smol-win { margin-left: clamp(0px, 7vw, 110px); }
   .kb-win { margin-right: clamp(0px, 6vw, 96px); }
   .lune { margin-left: clamp(0px, 4vw, 64px); margin-right: clamp(0px, 1.5vw, 24px); }

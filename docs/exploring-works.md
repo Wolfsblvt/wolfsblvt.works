@@ -31,9 +31,10 @@ includes projects at different stages, so follow each window's standing and offe
 | --- | --- |
 | [diffdevil](https://wolfsblvt.works/#diffdevil) | What changed in a pull request, and how those facts inform labels, checks and workflows. Links lead to the product site and Chrome extension. |
 | [Borrowed Coast](https://wolfsblvt.works/#borrowed-coast) | A slow strategy game about nations that can unmoor, in development. Switch between Chart, Watch and Nations for different views. |
+| [Foldfinch](https://wolfsblvt.works/#foldfinch) | Compatibility for iPhone Duo, in development. One lookup from the App Store’s Share Sheet shows what was tested on a Duo, what the listing only says and what is still unknown. Links lead to its landing page and source; there is no app to install yet. |
 | [smolpng](https://wolfsblvt.works/#smolpng) | Smaller images with little fuss. Work in progress; its source is linked and its own website is still coming. |
 | [Karaokebarr](https://wolfsblvt.works/#karaokebarr) | Self-hosted karaoke automation, in development. Open “See how a song gets ready” to follow the preparation journey. |
-| [Lunescence](https://wolfsblvt.works/#lunescence) | An early concept for giving a companion, assistant or character a body, voice and way of expressing themselves, then shaping that presence together. |
+| [Lunescence](https://wolfsblvt.works/#lunescence) | A private prototype for giving a companion, assistant or character a body, voice and way of expressing themselves, then shaping that presence together. It is not publicly available. |
 
 ## The Pile
 

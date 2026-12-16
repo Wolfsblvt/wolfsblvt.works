@@ -24,6 +24,8 @@ export default {
     // Shown as a visibly unavailable slot until the profile exists; set the URL and it becomes a link.
     bluesky: null,
     diffdevil: 'https://diffdevil.dev',
+    foldfinch: 'https://foldfinch.app/',
+    foldfinchSource: 'https://github.com/Wolfsblvt/foldfinch',
   },
 
   discord: { userId: '207895909734940674', handle: 'wolfsblvt' },
