@@ -1,0 +1,21 @@
+---
+/** Dear Little Planet, compact: the taped journal page with its picture and its reason, and the name beneath it. */
+import type { PileEntry } from '../../catalogue';
+import Page from './Page.astro';
+
+interface Props {
+  entry: PileEntry;
+}
+const { entry } = Astro.props;
+const { title } = entry.data;
+---
+
+<div class="dlp">
+  <Page />
+  <span class="dlp-name">{title}</span>
+</div>
+
+<style>
+  .dlp { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 8px 12px 2px; font-family: var(--sans); }
+  .dlp-name { font-weight: 600; font-size: 14px; line-height: 1.2; text-shadow: 0 0 8px #100b11; }
+</style>

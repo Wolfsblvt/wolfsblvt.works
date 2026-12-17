@@ -1,0 +1,63 @@
+---
+/**
+ * Foldfinch's window: one lookup from the App Store's Share Sheet. The project speaks in its own night ground, its
+ * gold finch and the words its answers use. The scene is a single answer with its three kinds of knowledge kept
+ * apart: what someone tested on a Duo, what the listing only implies, and what nobody knows yet. The app is a real
+ * one, and so is every fact about it: WorksOnDuo's public record for McDonald's as it stood on 24 November 2026
+ * (CC BY 4.0, named and linked in the scene). A verdict about somebody's real product has to be one somebody
+ * actually reached, so refresh the scene from that record instead of adjusting its words. The app wears a lettered
+ * tile, as Foldfinch's own design sheet does; its real icon is not ours to show.
+ * The lockup is the project's own, from its brand bundle (design/the-walk/assets/foldfinch/).
+ */
+import site from '../../../site.config.mjs';
+import lockupUrl from '../../../design/the-walk/assets/foldfinch/lockup-on-dark.svg?url';
+import Anchor from '../../components/Anchor.astro';
+import Icon from '../../components/Icon.astro';
+import './foldfinch.css';
+
+const SOURCE = 'https://worksonduo.com/apps/mcdonald-s';
+const KNOWN = [
+  { kind: 'seen', label: 'Tested on a Duo', words: 'WorksOnDuo opened version 26.72.5 on their own Duo. That’s where the bars come from.' },
+  { kind: 'said', label: 'From the listing', words: 'Version 26.102.0’s release notes don’t mention the Duo, and it’s still built with the iOS 26.5 SDK. That points to the same bars. Inferred, not seen.' },
+  { kind: 'open', label: 'Still unknown', words: 'Version 26.102.0 on a real Duo. No report yet.' },
+] as const;
+---
+
+<section id="foldfinch" class="frame sec lift" aria-labelledby="ff-h">
+  <div class="ff" data-reveal="ff">
+    <Anchor id="foldfinch" name="Foldfinch" />
+    <div class="ff-copy">
+      <h2 id="ff-h" class="ff-name"><img src={lockupUrl} alt="Foldfinch" width="278" height="43" /></h2>
+      <p class="ff-kicker">Compatibility for iPhone Duo <span class="ff-standing">In development</span></p>
+      <p class="ff-q">What is actually known about how this app behaves on iPhone Duo?</p>
+      <p class="ff-body">Plenty of ordinary apps still letterbox, stretch or stumble on the Duo’s inner display, and the App Store listing won’t tell you. Communities of owners already collect that evidence. Foldfinch brings it to where you choose apps, and keeps a test on a real Duo apart from a claim.</p>
+      <p class="ff-body">Free and open source. Everything is looked up on your device: no account, no ads, no server of ours.</p>
+      <div class="ff-actions">
+        <a class="ff-btn" href={site.links.foldfinch}>foldfinch.app →</a>
+        <a class="ff-btn ff-btn-line" href={site.links.foldfinchSource}>Source on GitHub</a>
+      </div>
+    </div>
+
+    <div class="ff-sheet">
+      <p class="ff-share">
+        <span class="ff-tile" aria-hidden="true">M</span>
+        <span class="ff-app-name"><b>McDonald’s</b><span>Shared from the App Store</span></span>
+        <span class="ff-act"><Icon ui="lucide:share" size={14} />Check Duo compatibility</span>
+      </p>
+      <div class="ff-answer">
+        <div class="ff-draw" aria-hidden="true"><span class="ff-draw-app"></span></div>
+        <div>
+          <p class="ff-eyebrow">On iPhone Duo</p>
+          <p class="ff-word">Letterboxed</p>
+          <p class="ff-gloss">Stays phone-sized when you unfold, with bars on both sides.</p>
+        </div>
+      </div>
+      <dl class="ff-rows">
+        {KNOWN.map((row) => (
+          <div class={`ff-row ff-${row.kind}`}><dt>{row.label}</dt><dd>{row.words}</dd></div>
+        ))}
+      </dl>
+      <p class="ff-rule">No report means unknown, not broken. <span class="ff-source">Source: <a href={SOURCE}>WorksOnDuo</a>, checked 24 November 2026.</span></p>
+    </div>
+  </div>
+</section>

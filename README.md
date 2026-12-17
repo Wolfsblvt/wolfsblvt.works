@@ -22,10 +22,10 @@ everything else near the bottom. Come with something in mind, or see what catche
 
 ## Take the Walk
 
-- **[Find a project](https://wolfsblvt.works/#what).** Pull-request tools, floating nations, smaller images, karaoke
-  automation, embodied companions: diffdevil, Borrowed Coast, smolpng, Karaokebarr and Lunescence each have their own
-  window and voice. Their stages differ; the windows carry the current story and next step, including work in
-  progress and early concepts.
+- **[Find a project](https://wolfsblvt.works/#what).** Pull-request tools, floating nations, app compatibility for
+  a folding phone, smaller images, karaoke automation, embodied companions: diffdevil, Borrowed Coast, Foldfinch,
+  smolpng, Karaokebarr and Lunescence each have their own window and voice. Their stages differ; the windows carry
+  the current story and next step, including work in progress and a private prototype.
 - **[Rummage through the Pile](https://wolfsblvt.works/#whoa).** Ideas, small projects, notes and odd little artifacts,
   dealt afresh each day. Open **“There's more. A lot more.”** to spread out the whole collection without leaving
   the page.

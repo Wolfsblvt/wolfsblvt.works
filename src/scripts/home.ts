@@ -11,7 +11,7 @@ import { mountResident } from '../features/yoru/client/site';
 
 const SECTIONS = ['hi', 'what', 'why', 'what2', 'who', 'help', 'whoa', 'hello'] as const;
 const WORDS = ['hi', 'what', 'why', 'who', 'help', 'whoa', 'hello'] as const;
-const SECTION_HASH = /^#(hi|what|why|who|help|whoa|hello|diffdevil|borrowed-coast|smolpng|karaokebarr|lunescence)$/;
+const SECTION_HASH = /^#(hi|what|why|who|help|whoa|hello|diffdevil|borrowed-coast|smolpng|foldfinch|karaokebarr|lunescence)$/;
 
 function mountWalkSpy(): void {
   const hero = document.querySelector<HTMLElement>('[data-hero]');

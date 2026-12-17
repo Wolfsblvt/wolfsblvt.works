@@ -129,6 +129,9 @@ system's own monospace; each run of its non-ASCII glyphs sits in a cell exactly 
 primary face, so a fallback font for one stroke (the arc, on most systems) cannot push a line out of alignment. It is
 the mascot's command-line form, not a web font.
 
+**Addendum, 2026-12-17.** Foldfinch's window sets its words in the system face, as its app does, and its name is the
+lockup's drawn letters. It adds no web font.
+
 **Rejected.** A red accent for the current-section dot and underlines (it fought the palette).
 
 ### Handwriting is Wolf's voice, used sparingly
@@ -426,7 +429,8 @@ for the comparison and removed afterwards; the Returns in #916 keep them.
 
 **Date:** 2026-10-24 · **Status:** Current
 
-`#diffdevil`, `#borrowed-coast`, `#smolpng`, `#karaokebarr` and `#lunescence` (and the section words) arrive with
+`#diffdevil`, `#borrowed-coast`, `#smolpng`, `#foldfinch` (since 2026-12-17), `#karaokebarr` and `#lunescence` (and the
+section words) arrive with
 the walk's eased journey instead of the browser's jump, held before first paint like a Pile address. Each window
 carries a small `#` in its corner that travels there, puts the address in the bar and copies the link. Pile addresses
 are forgiving: `#noreplyyet` and `#no-reply-yet` resolve to `#pile-no-reply-yet`. The Pile's public address is `#whoa`,
@@ -509,6 +513,9 @@ closed door in the Pile.
 **Why.** The consolidated co-design (room #916) settled the five and their order. Shikkuri is paused and private; a
 door says that better than a window that had to invent a shelf.
 
+**Addendum, 2026-12-17.** There are six: Foldfinch joined between Borrowed Coast and smolpng (see "Foldfinch joins the
+walk with one Share Sheet lookup" below). The opener, the interlude and the shared guide line are unchanged.
+
 ### smolpng's window is light inside the dark-only site
 
 **Date:** 2026-10-23 · **Status:** Current
@@ -550,7 +557,8 @@ collection" and other captions under the object; stripping "12 songs · 2026" fr
 
 ### Lunescence carries its settled verbal brand with an open visual identity
 
-**Date:** 2026-10-23 · **Status:** Current
+**Date:** 2026-10-23 · **Status:** Current, except the standing line and the Workshop's example, which "Lunescence
+stands as a private prototype" below replaces
 
 The window is an open three-part typographic composition: The identity shines through. Embody. Express. Evolve. The
 Express scene is set like a passage from a play; the Lunescence Workshop ("Shape what shines through.") sits beside it
@@ -563,6 +571,65 @@ openness does not erase it.
 
 **Rejected.** The provisional moon and the three-line scene with a seconds-long reveal; a narrow "AI companion" pitch
 that hid the Workshop; a new wordmark.
+
+### Lunescence stands as a private prototype; one line with two finishes carries it
+
+**Date:** 2026-12-17 · **Status:** Current
+
+The standing line reads "Private prototype". The Workshop card gains the comparison the prototype shows best: "Come sit
+for a minute.", spoken once with the hand settling on the last word and once with it lingering 350 milliseconds
+longer, and the remark that the two are not quite the same invitation. The "That look. Keep that." exchange stays
+beneath it. The sentence about a look returning in a later conversation left the card. The window is still words only:
+no clip, no capture and no link into the private build.
+
+**Why.** Wolf asked for the refresh after the December project review (room #1188): Lunescence is no longer only a
+concept, and the same line with two finishes to the wave is its strongest example. Showing it needs a cut that is
+explicitly cleared for publication, and none is. Once the standing says "prototype", the removed sentence read as
+memory already working; "Inside the Workshop" still carries that as an ambition.
+
+**Rejected.** A second card or a launch treatment; publishing the private timing comparison; saying that identity,
+memory or autonomy are finished.
+
+**Reopen if.** A scrubbed public cut is explicitly cleared. The comparison can then be shown instead of described.
+
+### Foldfinch joins the walk with one Share Sheet lookup
+
+**Date:** 2026-12-17 · **Status:** Current
+
+The walk has a sixth window. Foldfinch sits between Borrowed Coast and smolpng; diffdevil still opens the walk. The window
+is the project's own night ground, ink and gold, its lockup from its brand bundle, and words in the system face. Its
+scene is one lookup from the App Store's Share Sheet: an answer ("Letterboxed") with three kinds of knowledge kept
+apart, what someone tested on a Duo, what the listing only implies, and what nobody knows yet, closed by "No report
+means unknown, not broken." The words are the ones the product's own answers use. One "In development" line. The
+window links foldfinch.app and the public source and offers nothing to install.
+
+The app looked up is real: McDonald's. Every fact in the scene is [WorksOnDuo's public
+record](https://worksonduo.com/apps/mcdonald-s) for it as checked on 24 November 2026: they opened version 26.72.5 on
+their own Duo and saw the bars; the latest version then, 26.102.0, says nothing about the Duo in its release notes and
+is built with the iOS 26.5 SDK, which points the same way without anyone having seen it; and no report exists for that
+version on a device. The scene names and links the source and its date, which is also the attribution its CC BY 4.0
+licence asks for. The app wears a lettered tile, not its icon.
+
+**Why.** Wolf chose Foldfinch for the walk after the December project review (room #1188), with the lookup as the
+visitor's moment. Keeping tested, said and unknown apart is the product's whole point, and one answer shows it where a
+feature tour would not. Its place keeps the light smolpng window between it and Karaokebarr: the two are both dark
+windows with a wordmark, a warm accent and a panel on the right, and side by side they read as one template.
+
+The first draft looked up an invented app. Wolf, on that draft: "please use a real app in the mockup/example. Not a
+fictional one. Choose something very popular. Reasonable." A name everybody knows makes the lookup land at once. Tala
+chose McDonald's because it is among the most-used apps on the store and the one widely known app in Foldfinch's own
+provider specimens that somebody actually ran on a Duo. A verdict about a real product has to be one somebody really
+reached, so the scene quotes a dated record and invents nothing about the app.
+
+**Rejected.** An invented app (the first draft; Wolf, above). A real app with made-up findings: it would publish a
+verdict nobody reached about somebody else's product. A better-known app without a device test (WhatsApp, Netflix):
+the scene would lose its "tested" row. The app's real icon. An install or TestFlight button, since there is no public
+build. A device frame or the App Store drawn behind the sheet. The name's typeface for running text; the project uses
+it for the name only.
+
+**Reopen if.** The record changes, for example the app is updated for the Duo: refresh the scene from the record or
+choose another app, and move the date. A public build exists, so the window can offer the real way in. The product's
+answer wording changes.
 
 ### Borrowed Coast: one crop of the coast, three ways of knowing it
 

@@ -20,6 +20,7 @@ export const ENDLESS_ORDER = [
   'needlewake',
   'rpgm',
   'presencecue',
+  'dear-little-planet',
   'no-reply-yet',
   'g-keys',
   'irrwisch',

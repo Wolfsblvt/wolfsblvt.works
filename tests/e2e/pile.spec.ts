@@ -142,13 +142,16 @@ test.describe('reduced motion', () => {
 });
 
 test.describe('addresses', () => {
-  test('a project window’s address arrives with the eased journey, under the header', async ({ page }) => {
-    await page.goto('/#karaokebarr');
-    await expect.poll(() => page.locator('#karaokebarr').evaluate((el) => Math.round(el.getBoundingClientRect().top)), { timeout: 10000 }).toBeLessThan(200);
-    expect(await page.locator('#karaokebarr').evaluate((el) => el.getBoundingClientRect().top)).toBeGreaterThan(40);
-    // The address comes back once the journey has arrived.
-    await expect(page).toHaveURL(/#karaokebarr$/);
-  });
+  // A window's address lives in two lists (the boot script and the home script); both must know every window.
+  for (const id of ['karaokebarr', 'foldfinch']) {
+    test(`a project window’s address arrives with the eased journey, under the header (#${id})`, async ({ page }) => {
+      await page.goto(`/#${id}`);
+      await expect.poll(() => page.locator(`#${id}`).evaluate((el) => Math.round(el.getBoundingClientRect().top)), { timeout: 10000 }).toBeLessThan(200);
+      expect(await page.locator(`#${id}`).evaluate((el) => el.getBoundingClientRect().top)).toBeGreaterThan(40);
+      // The address comes back once the journey has arrived.
+      await expect(page).toHaveURL(new RegExp(`#${id}$`));
+    });
+  }
 
   test('a loosely written entry address opens the entry and settles on the canonical one', async ({ page }) => {
     await page.goto('/#noreplyyet');

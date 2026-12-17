@@ -1,7 +1,7 @@
 ---
 /**
- * The home page: one long walk. Hi, What (diffdevil), Why, the other four project windows (Borrowed Coast, smolpng,
- * Karaokebarr, Lunescence), Who, Help, Whoa (the Pile and Endless) and Hello?. The Worker adds today's per-browser
+ * The home page: one long walk. Hi, What (diffdevil), Why, the other five project windows (Borrowed Coast, Foldfinch,
+ * smolpng, Karaokebarr, Lunescence), Who, Help, Whoa (the Pile and Endless) and Hello?. The Worker adds today's per-browser
  * pile seed to [data-pile] in production.
  */
 import site from '../../site.config.mjs';
@@ -13,6 +13,7 @@ import Help from '../sections/Help.astro';
 import Hero from '../sections/Hero.astro';
 import BorrowedCoast from '../sections/projects/BorrowedCoast.astro';
 import Diffdevil from '../sections/projects/Diffdevil.astro';
+import Foldfinch from '../sections/projects/Foldfinch.astro';
 import Karaokebarr from '../sections/projects/Karaokebarr.astro';
 import Lunescence from '../sections/projects/Lunescence.astro';
 import Smolpng from '../sections/projects/Smolpng.astro';
@@ -47,7 +48,7 @@ const structuredData = {
       window.__pileBoot = b;
       d.classList.add('pile-boot');
       try {
-        if (/^#(endless|pile-[a-z0-9]+(?:-[a-z0-9]+)*|hi|what|why|who|help|whoa|hello|diffdevil|borrowed-coast|smolpng|karaokebarr|lunescence)$/.test(location.hash)) {
+        if (/^#(endless|pile-[a-z0-9]+(?:-[a-z0-9]+)*|hi|what|why|who|help|whoa|hello|diffdevil|borrowed-coast|smolpng|foldfinch|karaokebarr|lunescence)$/.test(location.hash)) {
           b.hash = location.hash; b.url = location.href; b.state = history.state; b.restoration = history.scrollRestoration;
           history.scrollRestoration = 'manual';
           history.replaceState(history.state, '', location.href.replace(/#.*$/, ''));
@@ -82,6 +83,7 @@ const structuredData = {
         <div data-reveal="write"><div class="scribble" style="font-size:19px;transform:rotate(-2deg);width:max-content">not all of them are ready. yet.</div></div>
       </div>
       <BorrowedCoast />
+      <Foldfinch />
       <Smolpng />
       <Karaokebarr />
       <Lunescence />
