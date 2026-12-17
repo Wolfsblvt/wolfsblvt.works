@@ -596,19 +596,20 @@ memory or autonomy are finished.
 
 **Date:** 2026-12-17 · **Status:** Current
 
-The walk has a sixth window. Foldfinch sits between Borrowed Coast and smolpng; diffdevil still opens the walk. The window
-is the project's own night ground, ink and gold, its lockup from its brand bundle, and words in the system face. Its
-scene is one lookup from the App Store's Share Sheet: an answer ("Letterboxed") with three kinds of knowledge kept
-apart, what someone tested on a Duo, what the listing only implies, and what nobody knows yet, closed by "No report
-means unknown, not broken." The words are the ones the product's own answers use. One "In development" line. The
+The walk has a sixth window. Foldfinch sits between Borrowed Coast and smolpng; diffdevil still opens the walk. The
+window is the project's own night ground, ink and gold, its lockup from its brand bundle, and words in the system face.
+Its scene is one lookup from the App Store's Share Sheet: an answer ("Fills the display") with three kinds of knowledge
+kept apart, what someone tested on a Duo, what the app's build only implies, and what nobody knows yet, closed by "No
+report means unknown, not broken." The words are the ones the product's own answers use. One "In development" line. The
 window links foldfinch.app and the public source and offers nothing to install.
 
-The app looked up is real: McDonald's. Every fact in the scene is [WorksOnDuo's public
-record](https://worksonduo.com/apps/mcdonald-s) for it as checked on 24 November 2026: they opened version 26.72.5 on
-their own Duo and saw the bars; the latest version then, 26.102.0, says nothing about the Duo in its release notes and
-is built with the iOS 26.5 SDK, which points the same way without anyone having seen it; and no report exists for that
-version on a device. The scene names and links the source and its date, which is also the attribution its CC BY 4.0
-licence asks for. The app wears a lettered tile, not its icon.
+The app looked up is real: Bluesky. Every fact in the scene is [WorksOnDuo's public
+record](https://worksonduo.com/apps/bluesky-social) for it as checked on 12 December 2026: version 1.139.1 is built with
+the iOS 27.1 SDK, which lets an app use the whole inner display; nobody has run it on a Duo for either directory
+Foldfinch reads; and its release notes say nothing about the Duo, so whether it does anything with the fold is unknown.
+The scene names and links the source and its date, which is also the attribution its CC BY 4.0 licence asks for. The app
+wears its own mark: the butterfly from `@wolfsblvt/icons`, white on Bluesky's blue (`#0560ff`), the pairing its brand
+guidelines give as the default.
 
 **Why.** Wolf chose Foldfinch for the walk after the December project review (room #1188), with the lookup as the
 visitor's moment. Keeping tested, said and unknown apart is the product's whole point, and one answer shows it where a
@@ -616,19 +617,31 @@ feature tour would not. Its place keeps the light smolpng window between it and 
 windows with a wordmark, a warm accent and a panel on the right, and side by side they read as one template.
 
 The first draft looked up an invented app. Wolf, on that draft: "please use a real app in the mockup/example. Not a
-fictional one. Choose something very popular. Reasonable." A name everybody knows makes the lookup land at once. Tala
-chose McDonald's because it is among the most-used apps on the store and the one widely known app in Foldfinch's own
-provider specimens that somebody actually ran on a Duo. A verdict about a real product has to be one somebody really
-reached, so the scene quotes a dated record and invents nothing about the app.
+fictional one. Choose something very popular. Reasonable." The second looked up McDonald's behind a lettered tile: it is
+the one app in WorksOnDuo's feed that somebody actually ran on a Duo. Wolf, on that one: "just use the logo of the site
+they provide, favicon or whatever, that *looks* like the App Icon. If McDonald's is not okay, let's use some open
+source/available app, like Wikipedia or such." Tala chose Bluesky: its app is open source and widely used, WorksOnDuo
+has a dated record for it, and its mark is already admitted in the icon package, where every brand mark on this site has
+to come from. A verdict about a real product has to be one somebody really reached, so the scene quotes that record and
+invents nothing about the app.
+
+The switch costs the scene its device test. On 16 December 2026 one app of the 1,345 in WorksOnDuo's feed had been run
+on a Duo, and none of the 1,644 in DuoKits'. The scene now shows the usual answer instead of the rare one: an inference,
+marked as one, with the tested row saying that nobody has.
+
+The mark says which app this is. Bluesky's trademark policy allows the butterfly as a link to a profile and does not
+mention a use like this one, so the scene rests on referring to the app truthfully, not on a grant. That is Tala's
+reading of the published policy, not legal advice. `LICENSES/README.md` already says the Bluesky mark stays its owner's.
 
 **Rejected.** An invented app (the first draft; Wolf, above). A real app with made-up findings: it would publish a
-verdict nobody reached about somebody else's product. A better-known app without a device test (WhatsApp, Netflix): the
-scene would lose its "tested" row. The app's real icon: Wolf asked for it on 17 December 2026 "if that is allowed", and
-by Tala's reading it is not. Apple lets store artwork be used only to promote the store content, beside its badge, and
-McDonald's licenses its marks only by written permission. A scene that gives the app a verdict is neither, and the site
-would have to host its own copy. This is a reading of their published terms, not legal advice; written permission from
-McDonald's would change it. An install or TestFlight button, since there is no public build. A device frame or the App
-Store drawn behind the sheet. The name's typeface for running text; the project uses it for the name only.
+verdict nobody reached about somebody else's product. McDonald's with its golden arches: it keeps the device test, but
+McDonald's licenses its marks only by written permission, and its mark is not in the icon package. An app's App Store
+icon, whichever the app: Apple lets store artwork be used only to promote the store content, beside its badge.
+Wikipedia: neither directory has a record for it, so there is nothing true to show. Telegram: its press page hands out
+its logos for illustrations, the clearest permission of all, but its mark is not in the icon package. Admitting it is a
+change to `@wolfsblvt/icons`; the scene can move to it afterwards. An install or TestFlight button, since there is no
+public build. A device frame or the App Store drawn behind the sheet. The name's typeface for running text; the project
+uses it for the name only.
 
 **Reopen if.** The record changes, for example the app is updated for the Duo: refresh the scene from the record or
 choose another app, and move the date. A public build exists, so the window can offer the real way in. The product's

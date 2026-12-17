@@ -2,11 +2,13 @@
 /**
  * Foldfinch's window: one lookup from the App Store's Share Sheet. The project speaks in its own night ground, its
  * gold finch and the words its answers use. The scene is a single answer with its three kinds of knowledge kept
- * apart: what someone tested on a Duo, what the listing only implies, and what nobody knows yet. The app is a real
- * one, and so is every fact about it: WorksOnDuo's public record for McDonald's as it stood on 24 November 2026
- * (CC BY 4.0, named and linked in the scene). A verdict about somebody's real product has to be one somebody
- * actually reached, so refresh the scene from that record instead of adjusting its words. The app wears a lettered
- * tile, as Foldfinch's own design sheet does; its real icon is not ours to show.
+ * apart: what someone tested on a Duo, what the app's build only implies, and what nobody knows yet. The app is a real
+ * one, and so is every fact about it: WorksOnDuo's public record for Bluesky as it stood on 12 December 2026 (CC BY
+ * 4.0, named and linked in the scene). A verdict about somebody's real product has to be one somebody actually
+ * reached, so refresh the scene from that record instead of adjusting its words. Nobody had run it on a Duo then, and
+ * the scene says so: the solid mark is kept for what someone saw on a device, and no row here has earned it.
+ * The app wears its own mark, from the curated icon package like every brand mark on the site: white on Bluesky's
+ * blue, the pairing its brand guidelines give as the default.
  * The lockup is the project's own, from its brand bundle (design/the-walk/assets/foldfinch/).
  */
 import site from '../../../site.config.mjs';
@@ -15,11 +17,11 @@ import Anchor from '../../components/Anchor.astro';
 import Icon from '../../components/Icon.astro';
 import './foldfinch.css';
 
-const SOURCE = 'https://worksonduo.com/apps/mcdonald-s';
+const SOURCE = 'https://worksonduo.com/apps/bluesky-social';
 const KNOWN = [
-  { kind: 'seen', label: 'Tested on a Duo', words: 'WorksOnDuo opened version 26.72.5 on their own Duo. That’s where the bars come from.' },
-  { kind: 'said', label: 'From the listing', words: 'Version 26.102.0’s release notes don’t mention the Duo, and it’s still built with the iOS 26.5 SDK. That points to the same bars. Inferred, not seen.' },
-  { kind: 'open', label: 'Still unknown', words: 'Version 26.102.0 on a real Duo. No report yet.' },
+  { mark: 'open', label: 'Tested on a Duo', words: 'Nobody yet. No directory has a report from a real Duo.' },
+  { mark: 'said', label: 'From its build', words: 'Version 1.139.1 is built with the iOS 27.1 SDK, which lets an app use the whole inner display. Inferred, not seen.' },
+  { mark: 'open', label: 'Still unknown', words: 'Whether it does anything with the fold. Its release notes don’t mention the Duo.' },
 ] as const;
 ---
 
@@ -40,24 +42,24 @@ const KNOWN = [
 
     <div class="ff-sheet">
       <p class="ff-share">
-        <span class="ff-tile" aria-hidden="true">M</span>
-        <span class="ff-app-name"><b>McDonald’s</b><span>Shared from the App Store</span></span>
+        <span class="ff-tile" aria-hidden="true"><Icon brand="bluesky" size={24} /></span>
+        <span class="ff-app-name"><b>Bluesky Social</b><span>Shared from the App Store</span></span>
         <span class="ff-act"><Icon ui="lucide:share" size={14} />Check Duo compatibility</span>
       </p>
       <div class="ff-answer">
         <div class="ff-draw" aria-hidden="true"><span class="ff-draw-app"></span></div>
         <div>
           <p class="ff-eyebrow">On iPhone Duo</p>
-          <p class="ff-word">Letterboxed</p>
-          <p class="ff-gloss">Stays phone-sized when you unfold, with bars on both sides.</p>
+          <p class="ff-word">Fills the display</p>
+          <p class="ff-gloss">Uses the whole inner display, no bars. It may still be the phone layout, just wider.</p>
         </div>
       </div>
       <dl class="ff-rows">
         {KNOWN.map((row) => (
-          <div class={`ff-row ff-${row.kind}`}><dt>{row.label}</dt><dd>{row.words}</dd></div>
+          <div class={`ff-row ff-${row.mark}`}><dt>{row.label}</dt><dd>{row.words}</dd></div>
         ))}
       </dl>
-      <p class="ff-rule">No report means unknown, not broken. <span class="ff-source">Source: <a href={SOURCE}>WorksOnDuo</a>, checked 24 November 2026.</span></p>
+      <p class="ff-rule">No report means unknown, not broken. <span class="ff-source">Source: <a href={SOURCE}>WorksOnDuo</a>, checked 12 December 2026.</span></p>
     </div>
   </div>
 </section>
