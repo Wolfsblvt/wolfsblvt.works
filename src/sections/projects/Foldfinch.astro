@@ -2,8 +2,11 @@
 /**
  * Foldfinch's window: one lookup from the App Store's Share Sheet. The project speaks in its own night ground, its
  * gold finch and the words its answers use. The scene is a single answer with its three kinds of knowledge kept
- * apart: what someone tested on a Duo, what the listing only says, and what nobody knows yet. The app shown is
- * invented and wears a lettered tile, as Foldfinch's own design sheet does, so nobody else's app is judged here.
+ * apart: what someone tested on a Duo, what the listing only implies, and what nobody knows yet. The app is a real
+ * one, and so is every fact about it: WorksOnDuo's public record for McDonald's as it stood on 24 November 2026
+ * (CC BY 4.0, named and linked in the scene). A verdict about somebody's real product has to be one somebody
+ * actually reached, so refresh the scene from that record instead of adjusting its words. The app wears a lettered
+ * tile, as Foldfinch's own design sheet does; its real icon is not ours to show.
  * The lockup is the project's own, from its brand bundle (design/the-walk/assets/foldfinch/).
  */
 import site from '../../../site.config.mjs';
@@ -12,10 +15,11 @@ import Anchor from '../../components/Anchor.astro';
 import Icon from '../../components/Icon.astro';
 import './foldfinch.css';
 
+const SOURCE = 'https://worksonduo.com/apps/mcdonald-s';
 const KNOWN = [
-  { kind: 'seen', label: 'Tested on a Duo', words: 'Someone ran version 3.1 on a Duo. That’s where the bars come from.' },
-  { kind: 'said', label: 'From the listing', words: '“Supports iPhone Duo.” The developer says so. A claim, not a test.' },
-  { kind: 'open', label: 'Still unknown', words: 'Version 4.0. Nobody has run it on a Duo yet.' },
+  { kind: 'seen', label: 'Tested on a Duo', words: 'WorksOnDuo opened version 26.72.5 on their own Duo. That’s where the bars come from.' },
+  { kind: 'said', label: 'From the listing', words: 'Version 26.102.0’s release notes don’t mention the Duo, and it’s still built with the iOS 26.5 SDK. That points to the same bars. Inferred, not seen.' },
+  { kind: 'open', label: 'Still unknown', words: 'Version 26.102.0 on a real Duo. No report yet.' },
 ] as const;
 ---
 
@@ -36,8 +40,8 @@ const KNOWN = [
 
     <div class="ff-sheet">
       <p class="ff-share">
-        <span class="ff-tile" aria-hidden="true">K</span>
-        <span class="ff-app-name"><b>Kettlewick</b><span>Shared from the App Store</span></span>
+        <span class="ff-tile" aria-hidden="true">M</span>
+        <span class="ff-app-name"><b>McDonald’s</b><span>Shared from the App Store</span></span>
         <span class="ff-act"><Icon ui="lucide:share" size={14} />Check Duo compatibility</span>
       </p>
       <div class="ff-answer">
@@ -53,7 +57,7 @@ const KNOWN = [
           <div class={`ff-row ff-${row.kind}`}><dt>{row.label}</dt><dd>{row.words}</dd></div>
         ))}
       </dl>
-      <p class="ff-rule">No report means unknown, not broken.</p>
+      <p class="ff-rule">No report means unknown, not broken. <span class="ff-source">Source: <a href={SOURCE}>WorksOnDuo</a>, checked 24 November 2026.</span></p>
     </div>
   </div>
 </section>

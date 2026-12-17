@@ -50,6 +50,9 @@
 .ff-open dt::before { border-style: dotted; }
 .ff-row dd { margin: 0; font-size: 15px; line-height: 1.45; color: var(--ff-ink-2); }
 .ff-rule { margin: 0; padding-top: 14px; border-top: 1px solid var(--ff-line); font-size: 13.5px; line-height: 1.4; color: var(--ff-ink-2); }
+.ff-source { display: block; margin-top: 4px; font-size: 12.5px; }
+.ff-source a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.ff-source a:hover, .ff-source a:focus-visible { color: var(--ff-ink); }
 
 /* Once in view the sheet comes up and the three kinds of knowing arrive one after another. Without JavaScript, and
    under reduced motion, the finished answer is simply there. */

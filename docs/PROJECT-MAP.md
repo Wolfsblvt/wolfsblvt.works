@@ -75,3 +75,6 @@ is generated outside the bundle. `design/marks/` retains co-design and the optio
 - [diffdevil](https://github.com/Wolfsblvt/diffdevil), whose window on the walk uses its own theme.
 - [foldfinch](https://github.com/Wolfsblvt/foldfinch), whose window uses its lockup, colours and answer wording. The
   lockup in `design/the-walk/assets/foldfinch/` is a copy from its brand bundle; refresh it from there.
+  The app in its scene is a real one, quoted from a dated public record; see Decisions before changing a word of it.
+- [petit-mcp](https://github.com/Wolfsblvt/petit-mcp), Dear Little Planet's repository. Sprout on its Pile page is
+  drawn from that project's brand source (`brand/source/planet-journal/`); refresh the drawing from there.

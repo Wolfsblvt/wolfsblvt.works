@@ -599,21 +599,37 @@ memory or autonomy are finished.
 The walk has a sixth window. Foldfinch sits between Borrowed Coast and smolpng; diffdevil still opens the walk. The window
 is the project's own night ground, ink and gold, its lockup from its brand bundle, and words in the system face. Its
 scene is one lookup from the App Store's Share Sheet: an answer ("Letterboxed") with three kinds of knowledge kept
-apart, what someone tested on a Duo, what the listing only says, and what nobody knows yet, closed by "No report means
-unknown, not broken." The words are the ones the product's own answers use. The app looked up is invented and wears a
-lettered tile, as on Foldfinch's design sheet. One "In development" line. The window links foldfinch.app and the public
-source and offers nothing to install.
+apart, what someone tested on a Duo, what the listing only implies, and what nobody knows yet, closed by "No report
+means unknown, not broken." The words are the ones the product's own answers use. One "In development" line. The
+window links foldfinch.app and the public source and offers nothing to install.
+
+The app looked up is real: McDonald's. Every fact in the scene is [WorksOnDuo's public
+record](https://worksonduo.com/apps/mcdonald-s) for it as checked on 24 November 2026: they opened version 26.72.5 on
+their own Duo and saw the bars; the latest version then, 26.102.0, says nothing about the Duo in its release notes and
+is built with the iOS 26.5 SDK, which points the same way without anyone having seen it; and no report exists for that
+version on a device. The scene names and links the source and its date, which is also the attribution its CC BY 4.0
+licence asks for. The app wears a lettered tile, not its icon.
 
 **Why.** Wolf chose Foldfinch for the walk after the December project review (room #1188), with the lookup as the
 visitor's moment. Keeping tested, said and unknown apart is the product's whole point, and one answer shows it where a
 feature tour would not. Its place keeps the light smolpng window between it and Karaokebarr: the two are both dark
 windows with a wordmark, a warm accent and a panel on the right, and side by side they read as one template.
 
-**Rejected.** A real app as the example: its standing changes, and the scene would pass a verdict on somebody else's
-product. An install or TestFlight button, since there is no public build. A device frame or the App Store drawn behind
-the sheet. The name's typeface for running text; the project uses it for the name only.
+The first draft looked up an invented app. Wolf, on that draft: "please use a real app in the mockup/example. Not a
+fictional one. Choose something very popular. Reasonable." A name everybody knows makes the lookup land at once. Tala
+chose McDonald's because it is among the most-used apps on the store and the one widely known app in Foldfinch's own
+provider specimens that somebody actually ran on a Duo. A verdict about a real product has to be one somebody really
+reached, so the scene quotes a dated record and invents nothing about the app.
 
-**Reopen if.** A public build exists, so the window can offer the real way in; or the product's answer wording changes.
+**Rejected.** An invented app (the first draft; Wolf, above). A real app with made-up findings: it would publish a
+verdict nobody reached about somebody else's product. A better-known app without a device test (WhatsApp, Netflix):
+the scene would lose its "tested" row. The app's real icon. An install or TestFlight button, since there is no public
+build. A device frame or the App Store drawn behind the sheet. The name's typeface for running text; the project uses
+it for the name only.
+
+**Reopen if.** The record changes, for example the app is updated for the Duo: refresh the scene from the record or
+choose another app, and move the date. A public build exists, so the window can offer the real way in. The product's
+answer wording changes.
 
 ### Borrowed Coast: one crop of the coast, three ways of knowing it
 
