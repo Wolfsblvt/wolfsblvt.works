@@ -54,7 +54,9 @@ test('opening scatters the pile and grows Endless over time, then gathers back',
 
 test('a compact object opens Endless and travels to its entry, focusing it', async ({ page }) => {
   await toPile(page);
-  const piece = page.locator('.pi:not([hidden]) a.cl').first();
+  // Every third piece of the day's pile rocks gently, and Playwright waits for a stillness a rocking piece never
+  // reaches. Which pieces rock changes with the day's deal, so take the first one that holds still.
+  const piece = page.locator('.pi:not([hidden]):not(:has(.breathe)) a.cl').first();
   const id = await piece.getAttribute('data-pile-link');
   await piece.click();
   await expect(page).toHaveURL(new RegExp(`#pile-${id}$`));

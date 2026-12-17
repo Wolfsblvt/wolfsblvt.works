@@ -622,10 +622,13 @@ provider specimens that somebody actually ran on a Duo. A verdict about a real p
 reached, so the scene quotes a dated record and invents nothing about the app.
 
 **Rejected.** An invented app (the first draft; Wolf, above). A real app with made-up findings: it would publish a
-verdict nobody reached about somebody else's product. A better-known app without a device test (WhatsApp, Netflix):
-the scene would lose its "tested" row. The app's real icon. An install or TestFlight button, since there is no public
-build. A device frame or the App Store drawn behind the sheet. The name's typeface for running text; the project uses
-it for the name only.
+verdict nobody reached about somebody else's product. A better-known app without a device test (WhatsApp, Netflix): the
+scene would lose its "tested" row. The app's real icon: Wolf asked for it on 17 December 2026 "if that is allowed", and
+by Tala's reading it is not. Apple lets store artwork be used only to promote the store content, beside its badge, and
+McDonald's licenses its marks only by written permission. A scene that gives the app a verdict is neither, and the site
+would have to host its own copy. This is a reading of their published terms, not legal advice; written permission from
+McDonald's would change it. An install or TestFlight button, since there is no public build. A device frame or the App
+Store drawn behind the sheet. The name's typeface for running text; the project uses it for the name only.
 
 **Reopen if.** The record changes, for example the app is updated for the Duo: refresh the scene from the record or
 choose another app, and move the date. A public build exists, so the window can offer the real way in. The product's

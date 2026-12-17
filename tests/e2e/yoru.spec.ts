@@ -199,9 +199,15 @@ for (const poke of [false, true]) {
     // Deterministically hold notification delivery. The writer changes real shared localStorage first.
     await page.addInitScript(() => addEventListener('storage', event => event.stopImmediatePropagation(), true));
     await page.goto('/503.html');
-    await page.evaluate(() => localStorage.setItem('yoru.acquaintance', JSON.stringify({
-      version: 1, familiarity: 0.4, wariness: 0, favouritePlace: null, discovered: [], lastSeen: '2026-10-24',
-    })));
+    // Already seen today, by the same local calendar day Yoru reads: he has no reason to greet a return, so the
+    // caption checked at the end can only come from the merge. A fixed date here would turn stale the next day.
+    await page.evaluate(() => {
+      const now = new Date();
+      const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+      localStorage.setItem('yoru.acquaintance', JSON.stringify({
+        version: 1, familiarity: 0.4, wariness: 0, favouritePlace: null, discovered: [], lastSeen: today,
+      }));
+    });
     await page.goto('/');
     await expect(page.locator('.yoru-resident')).toHaveCount(1);
     if (poke) await page.locator('.yoru-resident').click();
